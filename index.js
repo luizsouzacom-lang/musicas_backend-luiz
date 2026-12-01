@@ -13,6 +13,7 @@ const sql = mysql2.createPool({
     user: process.env.USUARIO_BANCO,
     password: process.env.SENHA_BANCO,
     database: process.env.NOME_BANCO
+    
 })
 
 app.get("/", (request, response) => { 
